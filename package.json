@@ -1,0 +1,13 @@
+{
+  "name": "minimal-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun src/server.ts",
+    "start": "bun src/server.ts"
+  },
+  "dependencies": {
+    "three": "^0.184.0"
+  }
+}

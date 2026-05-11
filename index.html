@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A minimal photo and video portfolio for a visual storyteller."
+    />
+    <title>Ari Vale | Photo + Video</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand" href="/#top" aria-label="Ari Vale home">Ari Vale</a>
+      <nav class="nav-links" aria-label="Portfolio sections">
+        <a href="/#work">Work</a>
+        <a href="/videos.html">Videos</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="intro" aria-labelledby="intro-title">
+        <canvas class="three-canvas" data-three-scene aria-hidden="true"></canvas>
+        <div class="intro-copy">
+          <div class="micro-grid" aria-hidden="true">
+            <span>Photo + Video</span>
+            <span>16:9</span>
+            <span>Still / Motion</span>
+          </div>
+          <h1 id="intro-title">quiet frames / honest stories</h1>
+          <p class="intro-text">
+            A minimal portfolio for documentary films, editorial photography,
+            music visuals, and intimate brand work.
+          </p>
+          <div class="intro-actions" aria-label="Primary actions">
+            <a class="text-link" href="#work">View selected work</a>
+            <a class="text-link" href="/videos.html">Video reel</a>
+            <a class="text-link muted" href="mailto:hello@example.com">hello@example.com</a>
+          </div>
+        </div>
+
+        <article class="featured-work" aria-label="Featured project">
+          <div class="media-frame thumb thumb-1">
+            <span class="play-mark" aria-hidden="true"></span>
+          </div>
+          <div class="featured-meta">
+            <span>Featured Film</span>
+            <strong>Low Light Study</strong>
+            <span>Short documentary, 06:42</span>
+          </div>
+        </article>
+      </section>
+
+      <section class="work-section" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <p class="eyebrow">Selected Work</p>
+          <h2 id="work-title">selected work, lightly arranged</h2>
+        </div>
+
+        <div class="filter-bar" aria-label="Filter portfolio work">
+          <button class="filter-button active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="video">Video</button>
+          <button class="filter-button" type="button" data-filter="photo">Photo</button>
+        </div>
+
+        <div class="portfolio-grid">
+          <article class="work-card" data-type="video">
+            <div class="work-thumb thumb thumb-2">
+              <span class="play-mark" aria-hidden="true"></span>
+            </div>
+            <div class="work-meta">
+              <span>Video</span>
+              <h3>North Window</h3>
+              <p>Editorial film, natural light portrait study.</p>
+            </div>
+          </article>
+
+          <article class="work-card" data-type="photo">
+            <div class="work-thumb thumb thumb-3"></div>
+            <div class="work-meta">
+              <span>Photo</span>
+              <h3>Room Tone</h3>
+              <p>Interiors and still-life images for an artist profile.</p>
+            </div>
+          </article>
+
+          <article class="work-card" data-type="video">
+            <div class="work-thumb thumb thumb-4">
+              <span class="play-mark" aria-hidden="true"></span>
+            </div>
+            <div class="work-meta">
+              <span>Video</span>
+              <h3>After the Shore</h3>
+              <p>Music video treatment with coastal movement and grain.</p>
+            </div>
+          </article>
+
+          <article class="work-card" data-type="photo">
+            <div class="work-thumb thumb thumb-5"></div>
+            <div class="work-meta">
+              <span>Photo</span>
+              <h3>Set Notes</h3>
+              <p>Behind-the-scenes stills from an independent film shoot.</p>
+            </div>
+          </article>
+
+          <article class="work-card" data-type="photo">
+            <div class="work-thumb thumb thumb-6"></div>
+            <div class="work-meta">
+              <span>Photo</span>
+              <h3>Hard Shadow</h3>
+              <p>Architectural forms, afternoon contrast, simple geometry.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-section" id="about" aria-labelledby="about-title">
+        <p class="eyebrow">About</p>
+        <h2 id="about-title">made for the work to breathe</h2>
+        <p>
+          Ari is a photographer and filmmaker working across portraits, short
+          documentaries, live sessions, and small brand films. The site keeps
+          the language sparse so the images and motion work can carry the room.
+        </p>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">shoots, edits, visual direction</h2>
+        </div>
+        <a class="contact-link" href="mailto:hello@example.com">hello@example.com</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Ari Vale</span>
+      <span>Photo + Video Portfolio</span>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
