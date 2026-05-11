@@ -44,6 +44,10 @@ const handler = {
     }
 
     if (!(await file.exists())) {
+      if (extname(filePath)) {
+        return new Response("Not found", { status: 404 });
+      }
+
       const fallback = Bun.file(join(root, "index.html"));
       return new Response(fallback, {
         headers: { "content-type": mimeTypes[".html"] },
